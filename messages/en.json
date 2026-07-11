@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "title": "Samra Roastery · محمصة سمراء",
+    "description": "From Jazan's terraces to your cup. Saudi specialty coffee with world-class mood."
+  },
+  "nav": {
+    "journey": "Journey",
+    "shop": "Shop",
+    "brew": "Brew guide",
+    "subscribe": "Subscribe",
+    "cta": "Order now ☕",
+    "switch": "ع"
+  },
+  "hero": {
+    "eyebrow": "From Jazan's terraces to your cup",
+    "line1": "Saudi coffee,",
+    "line2": "world-class mood",
+    "subhead": "We hand-roast Jazan Khawlani beans in small weekly batches. Farm to roastery to your cup, no fuss.",
+    "ctaPrimary": "Order now ☕",
+    "ctaSecondary": "See the bean journey",
+    "photoAlt": "Pouring coffee from the dallah into the cup",
+    "photoCaption": "The pour"
+  },
+  "journey": {
+    "eyebrow": "The whole story",
+    "title": "The Bean Journey",
+    "subhead": "From Jazan's terraces to your cup. Four stops, one bean. Scroll to follow it.",
+    "cornerLabel": "Bean journey",
+    "scenes": {
+      "farm": {
+        "num": "01",
+        "title": "The Farm",
+        "caption": "On Jazan's terraces, we hand-pick each cherry ripe and red."
+      },
+      "drying": {
+        "num": "02",
+        "title": "Drying",
+        "caption": "We dry them on raised beds under the Jazan sun, turning them daily."
+      },
+      "roast": {
+        "num": "03",
+        "title": "Roasting",
+        "caption": "Small batches. We listen for the crack and stop at peak flavor."
+      },
+      "pour": {
+        "num": "04",
+        "title": "The Cup",
+        "caption": "From dallah to cup, fresh and in full character."
+      }
+    }
+  },
+  "story": {
+    "eyebrow": "More than coffee",
+    "title": "From the land, by hand",
+    "body": "We work with farmers we know by name in the Jazan mountains. We pick, dry, and roast. Every step by human hands, not just machines. This coffee has people behind it.",
+    "shots": {
+      "farmer": {
+        "alt": "A farmer's hands holding red coffee cherries on Jazan's terraces",
+        "caption": "Hands in the field"
+      },
+      "terraces": {
+        "alt": "Green coffee-planted terraces of Jazan",
+        "caption": "Jazan terraces"
+      },
+      "roasting": {
+        "alt": "The roasting drum and warm coffee beans",
+        "caption": "The roast"
+      }
+    }
+  },
+  "about": {
+    "eyebrow": "Who we are",
+    "quote": "“We started with a little home roaster and too much love for coffee. Today we supply the best cafés, and nothing has changed: same hands, same mood.”",
+    "founder": "Abu Yaser · Founder, Samra Roastery",
+    "photoAlt": "Abu Yaser, founder of Samra Roastery, in the roastery",
+    "photoCaption": "The founder",
+    "stats": {
+      "years": { "num": "7", "label": "years roasting" },
+      "farms": { "num": "40", "label": "partner farms" },
+      "cafes": { "num": "12", "label": "cafés supplied" }
+    }
+  },
+  "shop": {
+    "eyebrow": "Fresh from the roastery",
+    "title": "Pick your bean",
+    "subhead": "Small batches, roasted after you order. Every bag arrives stamped with its roast date, so it reaches you at its best.",
+    "roast": "Roast",
+    "roastAria": "Roast level {level} of 5",
+    "add": "Add to cart",
+    "added": "Done! ✓",
+    "currency": "SAR"
+  },
+  "products": {
+    "khawlani-reserve": {
+      "name": "Khawlani Reserve",
+      "origin": "Jazan terraces",
+      "notes": ["Berry", "Caramel", "Honey"]
+    },
+    "faifa-peaks": {
+      "name": "Faifa Peaks",
+      "origin": "Faifa mountains",
+      "notes": ["Chocolate", "Hazelnut"]
+    },
+    "morning-cloud": {
+      "name": "Morning Cloud",
+      "origin": "Light roast",
+      "notes": ["Florals", "Citrus"]
+    },
+    "samra-dark": {
+      "name": "Samra Dark",
+      "origin": "Dark roast",
+      "notes": ["Cocoa", "Dates"]
+    }
+  },
+  "brew": {
+    "eyebrow": "In your hands",
+    "title": "How to brew V60",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Grind",
+        "body": "Medium grind, 22g beans to 360ml water at 93°. Weigh it, don't guess."
+      },
+      {
+        "n": "02",
+        "title": "Pour",
+        "body": "Bloom with 50ml, wait 30 seconds, then pour in slow circular pulses."
+      },
+      {
+        "n": "03",
+        "title": "Enjoy",
+        "body": "Total time 2:30 to 3:00. Swirl, pour, and drink it happy."
+      }
+    ]
+  },
+  "stockists": {
+    "label": "Find our coffee at cafés you love",
+    "cafes": ["Bun Corner", "Sidewalk Café", "Bean & Tale", "Najd Roast", "Bareeq", "Dhaw"]
+  },
+  "subscription": {
+    "eyebrow": "Save with a subscription",
+    "title": "Subscribe and save 20%",
+    "body": "Set your taste and delivery window, and we roast and deliver fresh every week or two. Change or pause anytime.",
+    "cta": "Start your subscription"
+  },
+  "footer": {
+    "blurb": "From Jazan's terraces to your cup. Hand-roasted, small batches, with mood.",
+    "columns": {
+      "shop": {
+        "title": "Shop",
+        "links": ["Khawlani Reserve", "Faifa Peaks", "Morning Cloud", "Samra Dark"]
+      },
+      "roastery": {
+        "title": "Roastery",
+        "links": ["Our story", "Brew guide", "Jazan farms", "Join us"]
+      },
+      "contact": {
+        "title": "Contact",
+        "links": ["Instagram", "TikTok", "WhatsApp", "Email"]
+      }
+    },
+    "whatsappTitle": "Follow the bean on WhatsApp",
+    "whatsappBody": "Join our WhatsApp list for every new roast and offer, first.",
+    "whatsappCta": "Subscribe on WhatsApp",
+    "whatsappMessage": "I'd like to subscribe to the Samra list ☕",
+    "copyright": "© 2026 Samra Roastery · Made with love in Jazan.",
+    "builtBy": "Built by Dhaif"
+  }
+}
